@@ -2,8 +2,8 @@ const CONFIG = Object.freeze({
   SHEET_NAME: '会員一覧_岐阜店',
   SPREADSHEET_ID: '1AiStDfjgb5sC-n0nnqHRDPHyqA4w4F05-tgkguPig_Y',
   // 岐阜店のLINE Login channel IDを設定する。
-  LOGIN_CHANNEL_ID: '__GIFU_LOGIN_CHANNEL_ID__',
-  COUPON_TITLE: '初回来店アンケート回答特典'
+  LOGIN_CHANNEL_ID: '2012868444',
+  COUPON_TITLE: '初回来場アンケート回答特典'
 });
 
 const SURVEY_HEADERS = Object.freeze([
@@ -1113,7 +1113,7 @@ function sendCoupon_(
                   customerData.pppId +
                   ' 様\n\n' +
                   'ご回答ありがとうございました！\n' +
-                  '初回来店アンケート回答特典のクーポンをお送りします🎁\n' +
+                  '初回来場アンケート回答特典のクーポンをお送りします🎁\n' +
                   'ご利用の際はスタッフへご提示ください。'
               },
 
