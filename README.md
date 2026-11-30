@@ -13,6 +13,8 @@
 
 船橋店のLIFFやGASへ誤送信しないよう、次の3つは未設定のプレースホルダーにしています。
 
+岐阜店の公式LINEアカウント（LINE Official Account Managerで確認済み）は `Arkadia岐阜店`（@386bjqxk）です。
+
 1. `index.html` の `LIFF_ID` に岐阜店用LIFF ID
 2. `index.html` の `GAS_API_URL` に岐阜店用GAS WebアプリURL
 3. `survey-api-gifu.gs` の `LOGIN_CHANNEL_ID` に岐阜店用LINE Login channel ID
